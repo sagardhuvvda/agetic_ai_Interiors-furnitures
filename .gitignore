@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+.pnp
+.pnp.*
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Environment variables (never commit secrets)
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Python / Backend (for future phases)
+__pycache__/
+*.py[cod]
+*.sqlite
+*.db
+venv/
+.venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
