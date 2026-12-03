@@ -1,0 +1,1 @@
+# agetic_ai_Interiors-furnitures
