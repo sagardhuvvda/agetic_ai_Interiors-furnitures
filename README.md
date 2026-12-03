@@ -30,3 +30,5 @@ cd backend
 cd backend
 .\.venv\Scripts\python.exe -m app.integrations.telegram_bot
 ```
+
+# agetic_ai_Interiors-furnitures
