@@ -26,6 +26,7 @@ google-sheets-key.json
 *service-account*.json
 *.pem
 *.key
+
 # Python / Backend (for future phases)
 __pycache__/
 *.py[cod]
